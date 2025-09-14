@@ -200,7 +200,7 @@ function showCart() {
             total += item.price * item.quantity;
         });
         
-        totalPrice.textContent = `$${total.toFixed(2)}`;
+        totalPrice.textContent = `$${total.toFixed(3)}`;
         
         // Agregar eventos a los botones de cantidad
         const decreaseButtons = document.querySelectorAll('.decrease-quantity');
@@ -359,7 +359,7 @@ function setupLoginForm() {
                 
                 // Redirigir a la página principal después de un breve retraso
                 setTimeout(() => {
-                    window.location.href = '../templates/tienda.html';
+                    window.location.href = '../templates/index.html';
                 }, 1500);
             } else {
                 // Mostrar mensaje de error

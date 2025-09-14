@@ -5,10 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mar & Tierra - Personajes</title>
+    <link rel="ico" href="../static/img/ico/colas.png">
     <link rel="stylesheet" href="../static/css/personajes.css">
 </head>
 
 <body>
+    <div id="burbujas-container"></div>
     <!-- Header con navegación -->
     <header>
         <div class="logo">
@@ -32,49 +34,49 @@
     <section class="personajes">
         <h2>Nuestros Personajes</h2>
         <div class="container">
-            <a href="liam/liam.html">
+            <a href="../templates/escena/liam/liam.html">
                 <div class="character lian" data-name="lian" data-description="Elegante y misteriosa en traje gris.">
-                    <img src="../static/img/personajes/UNO.png" alt="Lian" width="99" />
+                    <img src="../static/img/personajes/UNO.png" alt="Lian" />
                     <div class="card">
                         <h3>Lian</h3>
-                        <p>Formal y con mirada determinada.</p>
+                        <p>Formal y con mirada <br> determinada.</p>
                     </div>
                 </div>
             </a>
-            <a href="andrina/andrina.html">
+            <a href="../templates/escena/andrina/andrina.html">
                 <div class="character andrina" data-name="Andrina"
                     data-description="Con estilo atrevido y botas altas.">
-                    <img src="../static/img/personajes/DOS.png" alt="Andrina" width="99" />
+                    <img src="../static/img/personajes/DOS.png" alt="Andrina" />
                     <div class="card">
                         <h3>Andrina</h3>
-                        <p>Con estilo atrevido y botas altas.</p>
+                        <p>Con estilo atrevido <br>y botas altas.</p>
                     </div>
                 </div>
             </a>
-            <a href="coral/coral.html">
+            <a href="../templates/escena/coral/coral.html">
                 <div class="character coral" data-name="coral" data-description="Desenfadada y amigable.">
-                    <img src="../static/img/personajes/XIMENA.png" alt="Coral" width="99" />
+                    <img src="../static/img/personajes/XIMENA.png" alt="Coral"  />
                     <div class="card">
                         <h3>Coral</h3>
                         <p>Desenfadada y amigable.</p>
                     </div>
                 </div>
             </a>
-            <a href="ursula/ursula.html">
+            <a href="../templates/escena/ursula/ursula.html">
                 <div class="character ursula" data-name="Ursula" data-description="Vestido negro y actitud fuerte.">
-                    <img src="../static/img/personajes/CUATRO.png" alt="Úrsula" width="99" />
+                    <img src="../static/img/personajes/CUATRO.png" alt="Úrsula" />
                     <div class="card">
                         <h3>Úrsula</h3>
-                        <p>Vestido negro y actitud fuerte.</p>
+                        <p>Vestido negro y <br>actitud fuerte.</p>
                     </div>
                 </div>
             </a>
-            <a href="aqua/aqua.html">
+            <a href="../templates/escena/aqua/aqua.html">
                 <div class="character aqua" data-name="aqua" data-description="Formal y con mirada determinada.">
-                    <img src="../static/img/personajes/CINCO.png" alt="Aqua" width="99" />
+                    <img src="../static/img/personajes/CINCO.png" alt="Aqua"  />
                     <div class="card">
                         <h3>Aqua</h3>
-                        <p>Elegante y misterioso en traje gris.</p>
+                        <p>Elegante y misterioso <br>en traje gris.</p>
                     </div>
                 </div>
             </a>
@@ -93,6 +95,9 @@
         </div>
     </footer>
     <script src="../static/js/script.js"></script>
+    <script src="../static/js/lottie.min.js"></script>
+    <script src="../static/js/burbujas.js"></script>
+    <script src="../static/js/img_localStorage.js"></script>
 </body>
 
 </html>

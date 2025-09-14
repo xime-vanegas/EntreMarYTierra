@@ -8,52 +8,7 @@
   - Gestión de eventos y navegación
 */
 
-// Variables globales
-let cart = [];
-let products = [
-    {
-        id: 1,
-        name: "Collar de Perlas",
-        description: "Elegante collar de perlas inspirado en el océano",
-        price: 25.99,
-        image: "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-    },
-    {
-        id: 2,
-        name: "Pulsera de Conchas",
-        description: "Hermosa pulsera decorada con conchas marinas",
-        price: 15.50,
-        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-    },
-    {
-        id: 3,
-        name: "Libro de Cuentos",
-        description: "La historia de Mar & Tierra en edición especial",
-        price: 19.99,
-        image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-    },
-    {
-        id: 4,
-        name: "Figura de Sirena",
-        description: "Detallada figura de porcelana de una sirena",
-        price: 35.75,
-        image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-    },
-    {
-        id: 5,
-        name: "Taza Temática",
-        description: "Taza con diseño de olas y sirenas",
-        price: 12.99,
-        image: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-    },
-    {
-        id: 6,
-        name: "Póster Decorativo",
-        description: "Póster ilustrado del mundo submarino",
-        price: 9.99,
-        image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-    }
-];
+
 
 // Función que se ejecuta cuando el DOM está completamente cargado
 document.addEventListener('DOMContentLoaded', function() {
@@ -423,7 +378,7 @@ function setupLoginForm() {
                 
                 // Redirigir a la página principal después de un breve retraso
                 setTimeout(() => {
-                    window.location.href = '../templates/tienda.html';
+                    window.location.href = 'templates/index.html';
                 }, 1500);
             } else {
                 // Mostrar mensaje de error
