@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mar & Tierra - Tiendita</title>
-    <link rel="ico" href="../static/img/ico/colas.png">
+    <title>Entre Mar & Tierra - Tiendita</title>
+    <link rel="icon" href="../static/img/ico/colas.png">
     <link rel="stylesheet" href="../static/css/tienda.css">
+        <link rel="stylesheet" href="../static/css/cloud-loader.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NG+Modern:wght@100..400&display=swap" rel="stylesheet">
+    
 </head>
 <body>
     <!-- Header con navegación -->
@@ -15,7 +19,7 @@
             <div class="logo">
                 <a href="index.html">
                     <i class="fas fa-water"></i>
-                    <span>Mar & Tierra</span>
+                    <span>Entre Mar & Tierra</span>
                 </a>
             </div>
             <nav>
@@ -104,9 +108,9 @@
                         <img src="../static/img/nosotros.png" alt="Termo de agua">
                     </div>
                     <div class="producto-info">
-                        <h3>Termo de agua</h3>
+                        <h3>Stikers</h3>
                         <p>Taza con diseño de olas y sirenas</p>
-                        <div class="producto-precio">$900.000</div>
+                        <div class="producto-precio">$500</div>
                         <button class="add-to-cart" data-id="5" data-name="Termo de agua" data-price="900.000" data-image="../static/img/nosotros.png">Añadir al Carrito</button>
                     </div>
                 </div>
@@ -114,13 +118,13 @@
                 <!-- Producto 6 -->
                 <div class="producto-card">
                     <div class="producto-image">
-                        <img src="../static/img/nosotros.png" alt="taza">
+                        <img src="../static/img/libro.png" alt="taza">
                     </div>
                     <div class="producto-info">
-                        <h3>taza</h3>
+                        <h3>Libro</h3>
                         <p>Póster ilustrado del mundo submarino</p>
                         <div class="producto-precio">$30.000</div>
-                        <button class="add-to-cart" data-id="6" data-name="taza" data-price="30.000" data-image="../static/img/nosotros.png">Añadir al Carrito</button>
+                        <button class="add-to-cart" data-id="6" data-name="taza" data-price="30.000" data-image="../static/img/libro.png">Añadir al Carrito</button>
                     </div>
                 </div>
             </div>
@@ -147,13 +151,31 @@
         </div>
     </div>
 
+
+        <!-- Loader de nubes y sol para pantalla completa -->
+    <div id="cloud-loader" class="cloud-loader-container">
+        <div class="cloud-loader">
+            <div class="cloud front">
+                <span class="left-front"></span>
+                <span class="right-front"></span>
+            </div>
+            <span class="sun sunshine"></span>
+            <span class="sun"></span>
+            <div class="cloud back">
+                <span class="left-back"></span>
+                <span class="right-back"></span>
+            </div>
+            <div class="loader-message">Loader...</div>
+        </div>
+    </div>
+
     <!-- Footer -->
     <footer>
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
                     <i class="fas fa-water"></i>
-                    <span>Mar & Tierra</span>
+                    <span>Entre Mar & Tierra</span>
                     <p>En este proyecto nos sumergimos en el mundo de la Sirenita, reimaginando el cuento clásico con un toque moderno.</p>
                 </div>
                 <div class="footer-links">
@@ -177,15 +199,15 @@
                 <div class="footer-social">
                     <h3>Síguenos</h3>
                     <div class="social-icons">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="https://www.tiktok.com/@entre.marytierra?_t=ZS-8zpcWbu07Ox&_r=1"><i class="fab fa-tiktok-f"></i></a>
+
+                        <a href="https://www.instagram.com/entremarytierra_oficial/"><i class="fab fa-instagram"></i></a>
+
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2023 Mar & Tierra. Todos los derechos reservados.</p>
+                <p>&copy; 2025 Mar & Tierra. Todos los derechos reservados.</p>
                 <div class="footer-bottom-links">
                     <a href="#">Política de Privacidad</a>
                     <a href="#">Términos de Servicio</a>
@@ -194,6 +216,7 @@
         </div>
     </footer>
     <script src="../static/js/tienda.js"></script>
+    <script src="../static/js/cloud-loader.js"></script>
     <script src="../static/js/lottie.min.js"></script>
     <script src="../static/js/img_localStorage.js"></script>
 </body>

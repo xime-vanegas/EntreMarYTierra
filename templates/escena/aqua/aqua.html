@@ -3,9 +3,16 @@
 
 <head>
     <meta charset="UTF-8">
+    <title>Mar & Tierra - Aqua</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../../static/img/ico/colas.png">
     <link rel="stylesheet" href="../../../static/css/escena/css/style.css">
-    <title>Document</title>
+    <link rel="icon" href="../../../static/img/ico/colas.png">
+    <link rel="stylesheet" href="../../../static/css/loader.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NG+Modern:wght@100..400&display=swap"
+        rel="stylesheet">
 </head>
 
 <body class="aquacolor">
@@ -14,6 +21,8 @@
 
     <audio id="MusicaE1" src="../../../static/audios/aqua/narrador.mp3"></audio>
     <section class="container-big">
+
+
 
 
         <div class="contenedor-p1">
@@ -29,6 +38,10 @@
 
             <iframe src="escena1/index.html" frameborder="0"></iframe>
 
+
+
+
+
             <div class="parrafos">La superficie puede parecer maravillosa, pero todos saben que la verdadera magia está
                 bajo el mar. En las aguas cristalinas del reino de Atlántida, las sirenas vivían en armonía bajo el
                 reinado del serio pero justo Rey Tritón Ámbar. Ariel y sus hermanas solían disfrutar de la música y los
@@ -37,7 +50,24 @@
         </div>
     </section>
 
+    <!-- Loader marino con burbujas -->
+    <div id="loader" class="loader-container">
+        <div class="ocean-loader">
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="loader-message">Sumergiéndose en el océano...</div>
+        </div>
+    </div>
 
+    <script src="../../../static/js/loader.js"></script>
     <script>
 
 
@@ -50,7 +80,7 @@
         const btntexto = document.querySelector(".btn-Texto")
         const btnAudio = document.querySelector(".btnAudio");
         let pagina = 1;
-        let txtActivo = true;
+        let txtActivo = false;
         let audioActivo = true;
 
 

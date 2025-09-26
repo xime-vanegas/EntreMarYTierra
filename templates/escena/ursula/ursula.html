@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../../../static/img/ico/colas.png">
     <link rel="stylesheet" href="../../../static/css/escena/css/style.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="../../../static/css/loader.css">
+    <title>Mar & Tierra - Ursula</title>
 </head>
 
 <body class="ursulacolor">
@@ -33,15 +35,30 @@
                 facere debitis expedita asperiores tempora aspernatur perspiciatis optio cumque.</div>
         </div>
     </section>
-
-
+    <!-- Loader marino con burbujas -->
+    <div id="loader" class="loader-container">
+        <div class="ocean-loader">
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="loader-message">Sumergiéndose en el océano...</div>
+        </div>
+    </div>
+    <script src="../../../static/js/loader.js"></script>
     <script>
         const btnsiguiente = document.querySelector(".btn-Siguiente")
         const iframe = document.querySelector("iframe")
         const parrafos = document.querySelector(".parrafos")
         const btntexto = document.querySelector(".btn-Texto")
         let pagina = 1;
-        let txtActivo = true;
+        let txtActivo = false;
 
 
         btntexto.addEventListener("click", function () {

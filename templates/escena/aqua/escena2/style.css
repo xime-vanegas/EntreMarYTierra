@@ -37,7 +37,7 @@ body {
     margin:20px auto;
     width: 1200px;
     height: 540px;
-    background-image: url(img/fondo2\ .png);
+    background-image: url(img/fondo2.jpg);
     background-size: cover;
     position: relative;
     overflow: hidden;
@@ -332,6 +332,22 @@ left: 35px;
     height: 510px;
     position: absolute;
     cursor: pointer;
-    bottom: -170px;
 left: 800px;
+}
+
+
+.aqua2 {
+    width: 90%;
+    height: 100%;
+    right: 1000px;
+
+}
+
+#aqua2 {
+    width: 210px;
+    height: 205px;
+    position: absolute;
+    cursor: pointer;
+    bottom: 0;
+    left: 650px;
 }

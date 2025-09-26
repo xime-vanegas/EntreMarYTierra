@@ -3,15 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mar & Tierra - Inicio</title>
-    <link rel="ico" href="../static/img/ico/colas.png">
+    <title>Entre Mar & Tierra - Inicio</title>
+    <link rel="icon" href="../static/img/ico/colas.png">
     <link rel="stylesheet" href="../static/css/styles.css">
+        <link rel="stylesheet" href="../static/css/cloud-loader.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NG+Modern:wght@100..400&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Header con navegación -->
     <header>
         <div class="logo">
-            <h1>Mar & Tierra</h1>
+            <h1>Entre Mar & Tierra</h1>
         </div>
         <nav>
             <ul>
@@ -34,40 +37,38 @@
             <p>En este proyecto nos sumergimos en el mundo de la Sirenita, reimaginando el cuento clásico con un toque moderno. Explora nuestra versión única y emocionante de esta historia, donde la magia del mar y la tierra se unen de manera innovadora.</p>
         </div>
         <div class="hero-image">
-            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Sirena en el mar">
+            <img src="../static/img/castillo de la playa.png" alt="Sirena en el mar">
         </div>
     </section>
 
     <!-- Sección de colaboradores -->
-    <section class="colaboradores">
-        <div class="colaboradores-content">
-            <div class="colaboradores-text">
-                <h2>Nuestros Colaboradores</h2>
-                <p>Este proyecto ha sido posible gracias al esfuerzo y dedicación de nuestro talentoso equipo de colaboradores, quienes han trabajado arduamente para dar vida a esta reimaginación del clásico cuento de la Sirenita.</p>
-                <ul class="nombres-colaboradores">
-                    <li>Alicia Marín</li>
-                    <li>Carlos Oceano</li>
-                    <li>Elena Coral</li>
-                </ul>
-            </div>
-            <div class="colaboradores-image">
-                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Equipo de colaboradores">
-            </div>
-        </div>
     </section>
 
+
+<!-- Loader de nubes y sol para pantalla completa -->
+<div id="cloud-loader" class="cloud-loader-container">
+    <div class="cloud-loader">
+        <div class="sun"></div>
+        <div class="sunshine"></div>
+        <div class="cloud front"></div>
+        <div class="cloud back"></div>
+        <div class="loader-message">Loader...</div>
+    </div>
+</div>
+
+    
     <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <p>&copy; 2023 Mar & Tierra. Todos los derechos reservados.</p>
+            <p>&copy; 2025 Mar & Tierra. Todos los derechos reservados.</p>
             <div class="social-icons">
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-                <a href="#">Twitter</a>
+                <a href="https://www.tiktok.com/@entre.marytierra?_t=ZS-8zpcWbu07Ox&_r=1">Tik Tok</a>
+                <a href="https://www.instagram.com/entremarytierra_oficial/">Instagram</a>
             </div>
         </div>
     </footer>
 
+        <script src="../static/js/cloud-loader.js"></script>
     <script src="../static/js/script.js"></script>
     <script src="../static/js/lottie.min.js"></script>
 </body>

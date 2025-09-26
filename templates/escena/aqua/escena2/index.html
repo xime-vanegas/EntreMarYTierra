@@ -11,6 +11,8 @@
     <audio src="narrador.mp3" id="narrador"></audio>
     <audio src="rumbo.mp3" id="rumbo"></audio>
     <div class="container">
+
+          <div id="aqua2"></div>
       <img class="pez2" id="pez2" src="pez2.svg" alt="" />
       <img class="pez3" id="pez3" src="pez3.svg" alt="" />
       <img class="pez6" id="pez6" src="pez6.svg" alt="" />
@@ -21,6 +23,8 @@
       <div id="cangrejo"></div>
       <div id="pez4"></div>
       <div id="roca"></div>
+
+              <button class="invisible-btn" id="btn-pirotecnia"></button>
     </div>
 
     <script src="js/lottie.min.js"></script>
@@ -59,7 +63,7 @@
       let colorpez6 = 1;
       pez6.addEventListener("click", function () {
         if (colorpez6 == 1) {
-          pez6.style.filter = "hue-rotate(200deg)";
+          pez6.style.filter = "hue-rotate(71deg)";
           colorpez6 = 2;
         } else if (colorpez6 == 2) {
           pez6.style.filter = "hue-rotate(0deg)";
@@ -135,9 +139,11 @@
 
     document.getElementById("pez4").addEventListener("click", function(){
       estatua.stop()
-      estatua.playSegments([0,40], true)
+      estatua.play()
     })
     
+
+
 
 
       const roca = lottie.loadAnimation({
@@ -178,27 +184,27 @@
           cangrejo.stop();
           cangrejo.play();
         });
-    </script>
 
 
-
-          const estatua =lottie.loadAnimation({
-        container:document.getElementById("estatua"),
+        const aqua2 =lottie.loadAnimation({
+        container:document.getElementById("aqua2"),
         renderer: "svg",
         loop: false ,
         autoplay: false ,
-        path: "estatua.json"
+        path: "aqua2.json"
+    })
+
+    aqua2.addEventListener("DOMLoaded", function (){
+    aqua2.goToAndStop(0, true)
+    })
+
+    document.getElementById("aqua2").addEventListener("click", function(){
+    aqua2.stop()
+    aqua2.play()
     })
 
 
-            estatua.addEventListener("DOMLoaded", function (){
-      estatua.goToAndStop(0, true)
-    })
-
-
-    document.getElementById("pez4").addEventListener("click", function(){
-      estatua.stop()
-      estatua.play()
-    })
+        
+    </script>
   </body>
 </html>
